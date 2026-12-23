@@ -1,0 +1,63 @@
+{
+  "scenario": {
+    "T_hours": 48.0,
+    "V_m3": 2000.0,
+    "HRT_nominal_h": 2.0,
+    "tau_d_h": 0.5,
+    "shock_scale": 1.0,
+    "meas_noise_std": 0.015,
+    "fcst_noise_rel": 0.05,
+    "k_max_true": 9.5,
+    "k_max_model": 9.5,
+    "u_fixed_mg_L": 8.711
+  },
+  "strategies": {
+    "Fixed": {
+      "total_chem_kg_Al": 438.38,
+      "mean_dose_mg_Al_L": 8.711,
+      "max_dose_mg_Al_L": 8.711,
+      "mean_C_eff_mg_L": 0.2722,
+      "std_C_eff_mg_L": 0.1526,
+      "max_C_eff_mg_L": 0.7493,
+      "exceed_hours": 5.83,
+      "exceed_pct": 12.13,
+      "compliance_pct": 87.87,
+      "excess_P_kg": 1.04,
+      "molar_Al_to_Prem": 3.753,
+      "mean_ctrl_du": 0.0
+    },
+    "Feedback_PI": {
+      "total_chem_kg_Al": 341.5,
+      "mean_dose_mg_Al_L": 6.142,
+      "max_dose_mg_Al_L": 17.491,
+      "mean_C_eff_mg_L": 0.3583,
+      "std_C_eff_mg_L": 0.1217,
+      "max_C_eff_mg_L": 0.6644,
+      "exceed_hours": 7.42,
+      "exceed_pct": 15.42,
+      "compliance_pct": 84.58,
+      "excess_P_kg": 0.715,
+      "molar_Al_to_Prem": 3.009,
+      "mean_ctrl_du": 0.667
+    },
+    "MPC": {
+      "total_chem_kg_Al": 269.54,
+      "mean_dose_mg_Al_L": 4.528,
+      "max_dose_mg_Al_L": 18.0,
+      "mean_C_eff_mg_L": 0.4438,
+      "std_C_eff_mg_L": 0.0252,
+      "max_C_eff_mg_L": 0.5401,
+      "exceed_hours": 1.58,
+      "exceed_pct": 3.29,
+      "compliance_pct": 96.71,
+      "excess_P_kg": 0.059,
+      "molar_Al_to_Prem": 2.443,
+      "mean_ctrl_du": 0.443
+    }
+  },
+  "comparisons": {
+    "MPC_vs_Fixed_chem_saving_pct": 38.51,
+    "MPC_vs_PI_chem_saving_pct": 21.07,
+    "PI_vs_Fixed_chem_saving_pct": 22.1
+  }
+}
